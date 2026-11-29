@@ -1,5 +1,5 @@
 <h1>DISCLAIMER</h1>
-<h4>All Files In This Repository Are Files Found From Official Sources</h3>
+<h4>All Files In This Repository Are Files Found And Extracted From Official Sources</h3>
 <br>
 <h1>File Hashes</h1>
 
